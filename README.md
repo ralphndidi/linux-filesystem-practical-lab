@@ -32,17 +32,17 @@ organises training records in a home directory, applies file permissions, and fi
 ```
 linux-filesystem-practical-lab/
 ├── .github/
-│   ├── workflows/validate-lab.yml    # CI: lint, simulate the lab, verify, check evidence
+│   ├── workflows/validate-lab.yml   
 │   └── PULL_REQUEST_TEMPLATE.md
 ├── docs/
-│   └── lab-guide.md                  # Condensed command cheat-sheet for Tasks A-G
+│   └── lab-guide.md                 
 ├── notes/
-│   └── answers.md                    # Your written answers (edit this)
-├── screenshots/                      # Put your screenshots here (see naming below)
+│   └── answers.md                 
+├── screenshots/                      
 │   └── README.md
 ├── scripts/
-│   ├── demo_setup.sh                 # Builds a sample workspace (used by CI / for testing)
-│   └── verify_workspace.sh           # Checks YOUR ~/linux_practical workspace
+│   ├── demo_setup.sh                 
+│   └── verify_workspace.sh           
 ├── .gitignore
 ├── LICENSE
 └── README.md
