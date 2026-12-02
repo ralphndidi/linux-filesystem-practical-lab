@@ -1,0 +1,10 @@
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# The practice workspace lives in your home directory, not in this repo
+linux_practical/
